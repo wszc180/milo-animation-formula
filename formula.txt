@@ -1,0 +1,7 @@
+MILO FORMULA — Scene-Locked Animation
+CHARACTER LOCK (paste verbatim every scene): "Milo, small orange tabby, round face, amber eyes, cream belly, red scarf, head:body 1:1.2, cel-shaded, soft outline." Never reword.
+PROMPT TEMPLATE: [LOCK] + Scene: <action> + Place: <set> + Light: <light> + Camera: <move> + Sound: <cue> + Style: warm amber palette, 24fps, 16:9.
+SCENES: 1 Rainy street: Milo under awning, drizzle, neon reflections, wide shot, rain patter + low strings. 2 Alley: Milo follows a glowing lantern, tracking shot, footsteps, hum rises. 3 Rooftop: lantern lights, close-up amber eyes, hum swells, strings lift. 4 Glow: lantern opens, Milo bathed in light, crane up, hum + choir pad.
+WORKFLOW: seed 7 fixed; 4 takes/scene, keep best; img2img 0.35 for continuity; upscale 2x, denoise 0.2.
+TOOLS: Runway Gen-4 (motion 5, camera locked) / Pika 2.2; DaVinci edit; audio: rain loop -18dB, hum 220Hz sine -24dB, strings -14dB; master -16 LUFS.
+QC: frame-match LOCK at every cut; reject drift.
