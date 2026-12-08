@@ -17,7 +17,10 @@ def main() -> None:
     assert 1 <= len(text) <= 1000, f"length {len(text)} outside gate 1..1000"
     text.encode("utf-8")
     (out_dir / "entry.txt").write_text(text, encoding="utf-8")
-    print(f"wrote {len(text)} chars to {out_dir / 'entry.txt'}")
+    # Post-write verification: read back and confirm byte-identical output.
+    roundtrip = (out_dir / "entry.txt").read_text(encoding="utf-8")
+    assert roundtrip == text, "entry.txt differs from FORMULA after write"
+    print(f"wrote {len(text)} chars / {len(text.encode('utf-8'))} bytes to {out_dir / 'entry.txt'}")
 
 if __name__ == "__main__":
     main()
